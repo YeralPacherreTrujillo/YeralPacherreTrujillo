@@ -14,7 +14,7 @@
 ---
 ## ✅ Herramientas
 - Java
-- MySQL
+- SQL
 - Excel
 - PowerBI
 - HTML (nivel básico)
